@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <header>
+        <label for="person">Personal Budget Tracker</label>
+        <button>+Add Transaction</button>
+    </header>
+    <div>
+    <h3>Balance Summary</h3>
+    <p>Current balance: <strong>$1000.00</strong></p>
+    <p>Total income <span style="color: green;">$0.00</span></p>
+    <p>Total Exenses <span style="color: red;"> $0.00</span></p>
+
+
+    </div>
+    <div>
+        <h3>Statics</h3>
+        <p>Total Transaction:$0.00</p>
+         <p>Income Transaction:$0.00</p>
+         <p>Expense  Transaction:$0.00</p>
+    </div>
+    <div>
+        <h3>Transaction</h3>
+       <select name="" id=""> 
+        <option value="">all types</option>
+       </select>
+       <select name="" id="">
+        <option value="">All categories</option>
+       </select>
+       <table border="1">
+        <tr>
+            <th><strong>Date</strong></th>
+            <th><strong>Disceiption</strong></th>
+            <th><strong>category</strong></th>
+            <th><strong>Amount </strong></th>
+            <th><strong>Action</strong></th>
+        </tr>
+        <tr>
+            <td>may 3,2025 </td>
+             <td>sallery </td>
+              <td>sallery</td>
+               <td><span style="color: green;">+&4000.00</span></td>
+               <td><button>Edit</button> <button>Delete</button></td>
+
+        </tr>
+        <tr>
+            <td>Feb 2025</td>
+             <td>sallery </td>
+              <td>Education</td>
+               <td><span style="color: green;">+&3000.00</span></td>
+               <td><button>Edit</button> <button>Delete</button></td>
+        </tr>
+        <tr>
+            <td>jan 23,2025</td>
+             <td>sallery </td>
+              <td>Travel</td>
+               <td><span style="color: green;">+&2000.00</span></td>
+               <td><button>Edit</button> <button>Delete</button></td> 
+        </tr>
+       </table>
+       <h2>Add Transaction</h2>
+       <button>Cancel</button>
+    </div>
+    <div>
+        <form action="">
+
+        <label for="">type</label>
+        <input type="radio">income
+        <input type="radio">Expense
+        <br>
+        <label for="">Amount</label>
+        <input type="amount" placeholder="$0.00">
+        <br>
+        <label for="">Description</label>
+        <input type="text" name="" id="" placeholder="whats was this for?">
+        <br>
+        <label for="">Category</label>
+        <select name="Category" id="">
+            <option value="">othres</option>
+            <option value="">Salary</option>
+            <option value="">Education</option>
+            <option value="">Travel</option>
+           
+
+        </select>
+         <br>
+            <br>
+            <button>Add transction</button>
+        </form>
+
+
+
+
+
+
+    </div>
+</body>
+</html>
